@@ -1,5 +1,3 @@
----
-
 **[HedgehogPanel](https://github.com/Batacek/HedgehogPanel)** · 
 [Home](Home) · 
 [Getting Started](GettingStarted-Prerequisites) · 
